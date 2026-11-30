@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Planeje sua próxima viagem para as praias mais bonitas do litoral paulista com a Beach Trip.">
+  <title>Beach Trip | Sua próxima viagem começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#inicio" aria-label="Beach Trip - início"><span class="logo-icon">☀</span> beach<span>trip</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#inicio">Início</a>
+      <a href="#destinos">Destinos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#inscricao">Reservar viagem</a>
+      <a class="nav-login" href="#conta">Entrar / Cadastrar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="eyebrow">☀️ SEU PRÓXIMO DESTINO ESTÁ AQUI</span>
+        <h1>Respire fundo.<br><em>Você merece</em> essa praia.</h1>
+        <p>Escolha o destino, reúna quem você gosta e deixe a próxima lembrança por nossa conta.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#destinos">Explorar viagens <span>→</span></a>
+          <a class="button button-glass" href="#inscricao">Fazer inscrição</a>
+        </div>
+        <div class="hero-note"><span>✓</span> Viagens organizadas • Preços por pessoa • Litoral paulista</div>
+      </div>
+      <div class="hero-tag"><strong>3 destinos</strong><span>para descobrir</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="sobre">
+      <div>
+        <span class="eyebrow eyebrow-blue">SOBRE A BEACH TRIP</span>
+        <h2>Mais que uma viagem.<br><em>Uma pausa para viver.</em></h2>
+      </div>
+      <p>A Beach Trip é um projeto de site para facilitar a escolha e a inscrição em viagens para o litoral. Confira as opções, veja os valores e envie seus dados pelo formulário.</p>
+    </section>
+
+    <section class="destinations section-wrap" id="destinos">
+      <div class="section-heading">
+        <div><span class="eyebrow eyebrow-blue">ESCOLHA SEU PARAÍSO</span><h2>Próximas viagens</h2></div>
+        <p>Valores ilustrativos por pessoa.<br>Selecione um destino para preencher a inscrição.</p>
+      </div>
+      <div class="cards">
+        <article class="trip-card">
+          <div class="trip-image image-praia-grande"><span class="trip-label">Bate-volta</span></div>
+          <div class="trip-info"><div class="trip-meta"><span>📍 São Paulo</span><span>12 dez 2026</span></div>
+            <h3>Praia Grande</h3><p>Um dia para aproveitar o mar, caminhar na orla e relaxar.</p>
+            <div class="trip-bottom"><div><small>A partir de</small><strong>R$ 250,00</strong></div><button class="button button-small choose-trip" data-destino="Praia Grande - SP" data-preco="250">Escolher <span>→</span></button></div>
+          </div>
+        </article>
+        <article class="trip-card">
+          <div class="trip-image image-ubatuba"><span class="trip-label">Natureza</span></div>
+          <div class="trip-info"><div class="trip-meta"><span>📍 São Paulo</span><span>19 dez 2026</span></div>
+            <h3>Ubatuba</h3><p>Praias cercadas pela natureza e paisagens para guardar na memória.</p>
+            <div class="trip-bottom"><div><small>A partir de</small><strong>R$ 350,00</strong></div><button class="button button-small choose-trip" data-destino="Ubatuba - SP" data-preco="350">Escolher <span>→</span></button></div>
+          </div>
+        </article>
+        <article class="trip-card">
+          <div class="trip-image image-guaruja"><span class="trip-label">Favorito</span></div>
+          <div class="trip-info"><div class="trip-meta"><span>📍 São Paulo</span><span>09 jan 2027</span></div>
+            <h3>Guarujá</h3><p>Um destino perfeito para curtir o sol e conhecer novas paisagens.</p>
+            <div class="trip-bottom"><div><small>A partir de</small><strong>R$ 300,00</strong></div><button class="button button-small choose-trip" data-destino="Guarujá - SP" data-preco="300">Escolher <span>→</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="disclaimer">* Datas e preços são exemplos para fins de demonstração do projeto escolar. Não representam uma oferta comercial real.</p>
+    </section>
+
+    <section class="booking" id="inscricao">
+      <div class="booking-inner">
+        <div class="booking-copy">
+          <span class="eyebrow">VAMOS PLANEJAR?</span>
+          <h2>Sua próxima história começa com uma inscrição.</h2>
+          <p>Preencha os dados abaixo para registrar seu interesse em uma das viagens.</p>
+          <ul><li>✓ Escolha entre três destinos</li><li>✓ Informe quantas pessoas vão viajar</li><li>✓ Veja uma estimativa do valor total</li></ul>
+        </div>
+        <form class="form-card" id="formViagem">
+          <h3>Inscrição para viagem</h3>
+          <label for="nome">Nome completo</label><input id="nome" name="nome" type="text" placeholder="Digite seu nome" autocomplete="name" required>
+          <div class="form-row">
+            <div><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="voce@email.com" autocomplete="email" required></div>
+            <div><label for="telefone">Telefone</label><input id="telefone" name="telefone" type="tel" placeholder="(00) 00000-0000" autocomplete="tel" required></div>
+          </div>
+          <label for="destino">Destino escolhido</label>
+          <select id="destino" name="destino" required><option value="">Selecione um destino</option><option value="Praia Grande - SP" data-preco="250">Praia Grande - SP — R$ 250,00</option><option value="Ubatuba - SP" data-preco="350">Ubatuba - SP — R$ 350,00</option><option value="Guarujá - SP" data-preco="300">Guarujá - SP — R$ 300,00</option></select>
+          <div class="form-row">
+            <div><label for="pessoas">Quantidade de pessoas</label><input id="pessoas" name="pessoas" type="number" min="1" max="20" value="1" required></div>
+            <div><label for="dataViagem">Data da viagem</label><input id="dataViagem" name="dataViagem" type="text" placeholder="Definida pelo destino" readonly></div>
+          </div>
+          <div class="estimate"><span>Estimativa total</span><strong id="valorTotal">R$ 0,00</strong></div>
+          <button class="button button-primary button-submit" type="submit">Enviar inscrição <span>→</span></button>
+          <p class="form-message" id="mensagem" role="status" aria-live="polite"></p>
+          <small class="form-legal">Demonstração escolar: os dados não são enviados para uma empresa ou serviço externo.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="account-section section-wrap" id="conta">
+      <div class="account-heading"><span class="eyebrow eyebrow-blue">ÁREA DO VIAJANTE</span><h2>Acesse sua conta</h2><p>Crie um cadastro de demonstração ou entre com uma conta salva neste navegador.</p></div>
+      <div class="account-grid">
+        <form class="account-card" id="formCadastro">
+          <h3>Criar cadastro</h3>
+          <label for="cadNome">Nome</label><input id="cadNome" type="text" placeholder="Seu nome" required>
+          <label for="cadEmail">E-mail</label><input id="cadEmail" type="email" placeholder="seu@email.com" required>
+          <label for="cadSenha">Senha</label><input id="cadSenha" type="password" placeholder="Mínimo de 6 caracteres" minlength="6" required>
+          <button class="button button-primary button-submit" type="submit">Cadastrar</button>
+          <p class="account-message" id="cadMensagem" role="status"></p>
+        </form>
+        <form class="account-card account-card-light" id="formLogin">
+          <h3>Já tenho cadastro</h3>
+          <label for="loginEmail">E-mail</label><input id="loginEmail" type="email" placeholder="seu@email.com" required>
+          <label for="loginSenha">Senha</label><input id="loginSenha" type="password" placeholder="Sua senha" required>
+          <button class="button button-dark button-submit" type="submit">Entrar</button>
+          <p class="account-message" id="loginMensagem" role="status"></p>
+        </form>
+      </div>
+      <p class="security-note">Atenção: cadastro e login funcionam apenas como demonstração usando o armazenamento local do navegador. Não utilize senhas pessoais. Um sistema real precisa de servidor, banco de dados e autenticação segura.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo logo-footer" href="#inicio"><span class="logo-icon">☀</span> beach<span>trip</span></a>
+    <p>As melhores lembranças começam com um destino.</p>
+    <small>© 2026 Beach Trip • Projeto escolar</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
